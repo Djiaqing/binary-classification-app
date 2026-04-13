@@ -1,0 +1,20 @@
+{
+  "name": "binary-classification-app",
+  "version": "1.0.0",
+  "description": "基于机器学习算法的单分子电导数据多分类模型工具",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx serve",
+    "build": "echo 'No build step needed for static site'",
+    "preview": "npx serve"
+  },
+  "keywords": [
+    "machine-learning",
+    "classification",
+    "cnn",
+    "neural-network",
+    "single-molecule"
+  ],
+  "author": "Xiangtan University Y-Lab",
+  "license": "MIT"
+}
